@@ -1,0 +1,70 @@
+[{
+  "_id": {
+    "$oid": "68946f475d6f4c1cabeda1ef"
+  },
+  "name": "Oxford World's Classics",
+  "location": "Great Clarendon Street, Oxford, OX2 6DP, United Kingdom",
+  "establishedYear": 1901,
+  "contact": {
+    "email": "info@oup.com",
+    "phone": "+44 1865 556767",
+    "website": "https://global.oup.com/"
+  },
+  "image": "/src/assets/data/publisher/oxford_classics.png"
+},
+{
+  "_id": {
+    "$oid": "68946f9c5d6f4c1cabeda1f1"
+  },
+  "name": "Nhà sách Đông A",
+  "location": "62 Lê Lợi, Quận 1, TP. Hồ Chí Minh, Việt Nam",
+  "establishedYear": 2006,
+  "contact": {
+    "email": "support@donga.vn",
+    "phone": "028.38228678",
+    "website": "https://donga.vn"
+  },
+  "image": "/src/assets/data/publisher/donga.png"
+},
+{
+  "_id": {
+    "$oid": "6894d5dbd1ac9b31f522d969"
+  },
+  "name": "Nhà xuất bản Trẻ",
+  "location": "161B Lý Chính Thắng, Quận 3, TP. Hồ Chí Minh, Việt Nam",
+  "establishedYear": 1981,
+  "contact": {
+    "email": "info@nxbtre.com.vn",
+    "phone": "02839326530",
+    "website": "https://nxbtre.com.vn"
+  },
+  "image": "/src/assets/data/publisher/nxbtre.png"
+},
+{
+  "_id": {
+    "$oid": "6894d877d1ac9b31f522d973"
+  },
+  "name": "Nhà xuất bản Đại học Cần Thơ",
+  "location": "Khu 2, Đường 3/2, Quận Ninh Kiều, TP. Cần Thơ, Việt Nam",
+  "establishedYear": 2002,
+  "contact": {
+    "email": "nxb@ctu.edu.vn",
+    "phone": "0292.3832671",
+    "website": "https://nxb.ctu.edu.vn"
+  },
+  "image": "/src/assets/data/publisher/nxbctu.webp"
+},
+{
+  "_id": {
+    "$oid": "6894d8c3d1ac9b31f522d975"
+  },
+  "name": "Nhà xuất bản Giáo dục Việt Nam",
+  "location": "81 Trần Hưng Đạo, Quận Hoàn Kiếm, Hà Nội, Việt Nam",
+  "establishedYear": 1957,
+  "contact": {
+    "email": "contact@nxbgd.vn",
+    "phone": "024.38220408",
+    "website": "https://www.nxbgd.vn"
+  },
+  "image": "/src/assets/data/publisher/gdvn.png"
+}]

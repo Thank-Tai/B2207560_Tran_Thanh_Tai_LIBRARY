@@ -1,0 +1,121 @@
+[{
+  "_id": {
+    "$oid": "6894ce18d76edd2dc486a751"
+  },
+  "firstName": "Trần Thanh",
+  "lastName": "Tài",
+  "dateOfBirth": {
+    "$date": "2004-01-15T00:00:00.000Z"
+  },
+  "bio": "",
+  "gender": "Male",
+  "address": "Tích Thiện, Trà Ôn, Vĩnh Long",
+  "email": "tai123@gmail.com",
+  "password": "$2b$10$hJguJzOSnGkxzd5NFNobG.SPkCpvP40BDWS6uIahFvK9TIEO5Md1O",
+  "image": "NaN",
+  "role": "reader",
+  "createAt": {
+    "$date": "2025-08-07T16:02:32.764Z"
+  },
+  "updateAt": {
+    "$date": "2025-08-07T16:02:32.764Z"
+  },
+  "__v": 0,
+  "phone": "undefined"
+},
+{
+  "_id": {
+    "$oid": "6894ce55d76edd2dc486a754"
+  },
+  "firstName": "Huỳnh Đức",
+  "lastName": "Rạng",
+  "dateOfBirth": {
+    "$date": "2004-04-27T00:00:00.000Z"
+  },
+  "bio": "",
+  "gender": "Male",
+  "address": "An Phú Tân, Cầu Kè, Trà Vinh",
+  "email": "rang123@gmail.com",
+  "password": "$2b$10$Ybj/6SChaa.zlEtgzR/jgOysXNwvv3yMcJE7gDfFiaoCcmf3piBzy",
+  "image": "NaN",
+  "role": "reader",
+  "createAt": {
+    "$date": "2025-08-07T16:03:33.917Z"
+  },
+  "updateAt": {
+    "$date": "2025-08-07T16:03:33.917Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6894ce83d76edd2dc486a757"
+  },
+  "firstName": "Phạm Khang",
+  "lastName": "Văn",
+  "dateOfBirth": {
+    "$date": "2004-03-20T00:00:00.000Z"
+  },
+  "bio": "",
+  "gender": "Male",
+  "address": "An Phú Tân, Cầu Kè, Trà Vinh",
+  "email": "van123@gmail.com",
+  "password": "$2b$10$XNcY3vIaMRmuc.WVGmQonO5ynBIneKtFxYGSNiUDYG2aE7ezXqJpW",
+  "image": "NaN",
+  "role": "reader",
+  "createAt": {
+    "$date": "2025-08-07T16:04:19.714Z"
+  },
+  "updateAt": {
+    "$date": "2025-08-07T16:04:19.714Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6894ceb5d76edd2dc486a75a"
+  },
+  "firstName": "Phạm Thị Bách",
+  "lastName": "Khỏi",
+  "dateOfBirth": {
+    "$date": "2004-05-14T00:00:00.000Z"
+  },
+  "bio": "",
+  "gender": "Female",
+  "address": "An Phú Tân, Cầu Kè, Trà Vinh",
+  "email": "khoi123@gmail.com",
+  "password": "$2b$10$zm.kjc72nAsKRdcxglPG8uNZE1T9lNRZ2ZA6YRa3WOGO/ZqRmwNrG",
+  "image": "NaN",
+  "role": "reader",
+  "createAt": {
+    "$date": "2025-08-07T16:05:09.398Z"
+  },
+  "updateAt": {
+    "$date": "2025-08-07T16:05:09.398Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6894cf7ad76edd2dc486a783"
+  },
+  "firstName": "Nguyen",
+  "lastName": "Van A",
+  "dateOfBirth": {
+    "$date": "1995-01-01T00:00:00.000Z"
+  },
+  "bio": "",
+  "gender": "Male",
+  "address": "Hanoi",
+  "email": "admin1@gmail.com",
+  "password": "$2b$10$CyBlM5CLr44NWs5xgfZkiOGNiqAelv0dRvBiQFWPs1y9x5vIVBixa",
+  "image": "NaN",
+  "role": "admin",
+  "createAt": {
+    "$date": "2025-08-07T16:08:26.340Z"
+  },
+  "updateAt": {
+    "$date": "2025-08-07T16:08:26.340Z"
+  },
+  "__v": 0
+}]

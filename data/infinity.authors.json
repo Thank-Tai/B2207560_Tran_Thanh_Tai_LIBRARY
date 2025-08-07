@@ -1,0 +1,80 @@
+[{
+  "_id": {
+    "$oid": "68946e9b5d6f4c1cabeda1e4"
+  },
+  "name": "Lê Văn Hiếu",
+  "bio": "Lê Văn Hiếu là một nhà giáo và tác giả có nhiều đóng góp trong việc biên soạn sách giáo khoa Toán học cấp trung học. Với hơn 20 năm kinh nghiệm giảng dạy, ông đã tham gia vào nhiều dự án giáo dục quan trọng nhằm nâng cao chất lượng giảng dạy Toán học tại Việt Nam. Các tài liệu và sách của ông được đánh giá cao nhờ cách tiếp cận trực quan, dễ hiểu và phù hợp với chương trình giáo dục hiện đại.",
+  "dob": "1965-08-20",
+  "link": "https://levanhieu.edu.vn",
+  "image": "/src/assets/data/author/levanhieu.jpg"
+},
+{
+  "_id": {
+    "$oid": "68946eca5d6f4c1cabeda1e6"
+  },
+  "name": "Trần Thị Minh",
+  "bio": "Trần Thị Minh là một tác giả và chuyên gia giáo dục chuyên viết sách giáo khoa về Ngữ văn. Với niềm đam mê văn chương và sự am hiểu sâu sắc về ngôn ngữ, bà đã tham gia biên soạn nhiều tài liệu học tập giúp học sinh phát triển kỹ năng đọc hiểu và viết sáng tạo. Bà cũng là giảng viên tại một trường đại học danh tiếng, nơi bà truyền đạt kiến thức và kinh nghiệm cho thế hệ giáo viên tương lai.",
+  "dob": "1972-11-05",
+  "link": "https://tranthiminh.vn",
+  "image": "/src/assets/data/author/tranthiminh.jpg"
+},
+{
+  "_id": {
+    "$oid": "68946edc5d6f4c1cabeda1e8"
+  },
+  "name": "Nguyễn Quốc Bảo",
+  "bio": "Nguyễn Quốc Bảo là một chuyên gia trong lĩnh vực Khoa học tự nhiên và là đồng tác giả của nhiều cuốn sách giáo khoa Vật lý dành cho học sinh phổ thông. Với kiến thức sâu rộng và phương pháp giảng dạy hiện đại, ông đã giúp hàng ngàn học sinh yêu thích và hiểu rõ hơn về khoa học. Ngoài việc viết sách, ông còn tham gia các dự án phát triển giáo trình điện tử nhằm mang đến cách tiếp cận học tập linh hoạt và hiệu quả.",
+  "dob": "1980-03-12",
+  "link": "https://nguyenquocbao.vn",
+  "image": "/src/assets/data/author/nguyenquocbao.jpg"
+},
+{
+  "_id": {
+    "$oid": "68946eeb5d6f4c1cabeda1ea"
+  },
+  "name": "William Shakespeare",
+  "bio": "William Shakespeare là nhà viết kịch, nhà thơ và diễn viên vĩ đại người Anh, được coi là một trong những nhân vật có ảnh hưởng nhất trong nền văn học thế giới. Ông đã sáng tác hàng chục vở kịch kinh điển như 'Hamlet', 'Macbeth', 'Romeo and Juliet', 'Othello', 'King Lear'... Những tác phẩm của ông không chỉ phản ánh những vấn đề về quyền lực, tình yêu, thù hận, mà còn khai thác chiều sâu tâm lý con người một cách xuất sắc. Văn phong của ông có sức ảnh hưởng rộng lớn đến văn học, nghệ thuật và sân khấu thế giới trong suốt hàng thế kỷ qua.",
+  "dob": "1564-04-23",
+  "link": "https://shakespeare.org.uk",
+  "image": "/src/assets/data/author/shakespeare.jpg"
+},
+{
+  "_id": {
+    "$oid": "68946efe5d6f4c1cabeda1ec"
+  },
+  "name": "Victor Hugo",
+  "bio": "Victor Hugo là nhà văn, nhà thơ, nhà chính trị người Pháp, nổi tiếng với các tác phẩm vĩ đại như 'Les Misérables' và 'The Hunchback of Notre-Dame'. Ông là một trong những biểu tượng quan trọng của văn học lãng mạn thế kỷ 19, đồng thời cũng là một nhà hoạt động xã hội đầy nhiệt huyết. Các tác phẩm của ông phản ánh rõ rệt những vấn đề xã hội, sự đấu tranh của những người nghèo khổ và khao khát công bằng trong xã hội Pháp thế kỷ 19. Ông được xem là một trong những nhà văn có sức ảnh hưởng mạnh mẽ nhất mọi thời đại.",
+  "dob": "1802-02-26",
+  "link": "https://victorhugo.fr",
+  "image": "/src/assets/data/author/victorhugo.jpg"
+},
+{
+  "_id": {
+    "$oid": "6894d13ad1ac9b31f522d962"
+  },
+  "name": "Nguyễn Nhật Ánh",
+  "bio": "Nguyễn Nhật Ánh là một nhà văn nổi tiếng của Việt Nam, chuyên viết cho lứa tuổi thiếu nhi và thanh thiếu niên. Với phong cách kể chuyện mộc mạc, gần gũi và đầy cảm xúc, ông đã chinh phục hàng triệu độc giả qua những tác phẩm như 'Kính vạn hoa', 'Cho tôi xin một vé đi tuổi thơ', 'Tôi thấy hoa vàng trên cỏ xanh', v.v. Văn chương của ông thường mang đậm chất nhân văn, khơi gợi ký ức tuổi thơ và những rung cảm trong sáng về tình bạn, tình yêu và gia đình.",
+  "dob": "1955-05-07",
+  "link": "https://vi.wikipedia.org/wiki/Nguyễn_Nhật_Ánh",
+  "image": "/src/assets/data/author/nguyennhatanh.jpg"
+},
+{
+  "_id": {
+    "$oid": "6894d7ced1ac9b31f522d96e"
+  },
+  "name": "Bộ Giáo dục và Đào tạo",
+  "bio": "Bộ Giáo dục và Đào tạo là cơ quan của Chính phủ Việt Nam có chức năng quản lý nhà nước về giáo dục và đào tạo trong cả nước. Bộ chịu trách nhiệm xây dựng và ban hành chương trình giáo dục, biên soạn sách giáo khoa, và triển khai các chính sách đổi mới nhằm nâng cao chất lượng dạy và học. Ngoài ra, Bộ còn phối hợp với các tổ chức, nhà xuất bản và chuyên gia để phát hành tài liệu học tập phù hợp với từng cấp học, góp phần phát triển toàn diện năng lực và phẩm chất học sinh.",
+  "dob": "1945-08-28",
+  "link": "https://moet.gov.vn",
+  "image": "/src/assets/data/author/bgd.jpg"
+},
+{
+  "_id": {
+    "$oid": "6894d831d1ac9b31f522d970"
+  },
+  "name": "Trường Đại học Cần Thơ",
+  "bio": "Trường Đại học Cần Thơ là một trường đại học trọng điểm quốc gia, đóng vai trò then chốt trong việc đào tạo nguồn nhân lực, nghiên cứu khoa học và chuyển giao công nghệ phục vụ sự phát triển kinh tế - xã hội của vùng Đồng bằng sông Cửu Long và cả nước. Với sứ mệnh phát triển bền vững và hội nhập quốc tế, CTU không ngừng đổi mới nội dung và phương pháp giáo dục, tham gia biên soạn tài liệu học thuật, giáo trình và sách chuyên ngành ở nhiều lĩnh vực.",
+  "dob": "1966-03-31",
+  "link": "https://www.ctu.edu.vn",
+  "image": "/src/assets/data/author/ctu.jpg"
+}]
